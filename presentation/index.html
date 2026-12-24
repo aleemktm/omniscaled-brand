@@ -39,7 +39,7 @@ button{font:600 16px/1.2 Poppins,Arial,sans-serif;color:inherit;background:none;
 #cover .last{position:absolute;left:max(5vw,18px);bottom:clamp(24px,4vw,56px);z-index:1}
 #big{position:absolute;right:-34vmin;top:50%;height:112%;width:auto;aspect-ratio:1;transform:translateY(-50%);transition:translate .6s ease-out}
 .part{transition:transform .8s cubic-bezier(.2,.8,.2,1),fill .4s}
-@media(max-width:760px){#big{height:auto;width:120vw;right:-46vw;top:auto;bottom:-24vw;transform:none}#cover{justify-content:flex-start;padding-top:12vh}#cover .last{position:static;margin-top:0}}
+@media(max-width:760px),(max-aspect-ratio:3/2){#big{height:auto;width:min(120vw,95vh);right:-46vw;top:auto;bottom:-24vw;transform:none}#cover{justify-content:flex-start;padding-top:12vh}#cover .last{position:static;margin-top:0}}
 </style>
 <section class="s field" id="cover" aria-label="Cover">
 <svg id="big" class="build" data-m="3" role="img" aria-label="Ribbon O symbol"></svg>
